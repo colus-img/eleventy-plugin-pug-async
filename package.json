@@ -1,7 +1,7 @@
 {
-	"name": "@11ty/eleventy-plugin-pug",
-	"version": "1.0.0",
-	"description": "The `pug` template language plugin for Eleventy v3 and newer.",
+	"name": "eleventy-plugin-pug-async",
+	"version": "0.1.0",
+	"description": "The `pug` template language plugin for Eleventy.",
 	"keywords": [
 		"eleventy",
 		"eleventy-plugin",
@@ -9,6 +9,7 @@
 		"pug",
 		"html",
 		"template",
+		"async",
 		"ssg",
 		"static-site-generator"
 	],
@@ -26,23 +27,34 @@
 		"test": "test"
 	},
 	"scripts": {
-		"test": "echo \"Error: run tests from root directory\" && exit 1"
+		"test": "node --test test/*.js"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/11ty/eleventy-plugin-template-languages.git"
+		"url": "git+https://github.com/colus-img/eleventy-plugin-pug-async.git"
 	},
-	"author": "Zearin",
+	"author": "colus-img",
 	"license": "MIT",
 	"bugs": {
-		"url": "https://github.com/11ty/eleventy-plugin-template-languages/issues"
+		"url": "https://github.com/colus-img/eleventy-plugin-pug-async/issues"
 	},
-	"homepage": "https://github.com/11ty/eleventy-plugin-template-languages#readme",
+	"homepage": "https://github.com/colus-img/eleventy-plugin-pug-async#readme",
 	"engines": {
 		"node": ">=18"
 	},
 	"dependencies": {
 		"debug": "^4.3.5",
 		"pug": "^3.0.3"
+	},
+	"peerDependencies": {
+		"@11ty/eleventy": "^3.0.0"
+	},
+	"devDependencies": {
+		"@11ty/eleventy": "^3.1.0",
+		"@eslint/eslintrc": "^3.1.0",
+		"@eslint/js": "^9.6.0",
+		"eslint": "^9.6.0",
+		"eslint-config-prettier": "^9.1.0",
+		"prettier": "^3.3.2"
 	}
 }

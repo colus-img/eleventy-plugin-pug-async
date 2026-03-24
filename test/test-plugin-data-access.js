@@ -9,9 +9,15 @@ import {
 //	test subjects
 import Eleventy from "@11ty/eleventy";
 
+//	Other plugins I’ve looked at test their own code,
+//	but they don’t test how it interacts with Eleventy.
+//
+//	Pug had some a few rough edges in Eleventy 2, so
+//	I want to be sure it’s solid for Eleventy 3.
+
 
 describe('Pug Global Data', function() {
-	const GLOBAL_DATA_PROJECT_PATH 	= './pug/test-stubs/data-access'
+	const GLOBAL_DATA_PROJECT_PATH 	= './test-stubs/data-access'
 	const input						= path.join(GLOBAL_DATA_PROJECT_PATH, '_src')
 	const output					= path.join(GLOBAL_DATA_PROJECT_PATH, '_site')
 	const options	= {
@@ -24,7 +30,7 @@ describe('Pug Global Data', function() {
 		it('The compilation can use the data ', async function() {
 			let results = await eleventyInstance.toJSON();
 			equal(results.length, 1);
-			equal(results[0].outputPath, "./pug/test-stubs/data-access/_site/index.html");
+			equal(results[0].outputPath, "./test-stubs/data-access/_site/index.html");
 			equal(results[0].url, "/");
 		})
 	})

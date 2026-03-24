@@ -25,7 +25,7 @@ async function getResults(input, filename, content, data, pugOptions = {}) {
 describe('Pug: Tests ported from core', function() {
 
 	context('Virtual template', function() {
-		const input = './pug/test-stubs/virtual'
+		const input = './test-stubs/virtual'
 
 		it('Render file', async function() {
 			let results = await getResults(input, "index.pug", "p= name", { name: "Zach" });
@@ -45,7 +45,7 @@ describe('Pug: Tests ported from core', function() {
 	});
 
 	context('Includes and extends', function() {
-		const input = './pug/test-stubs/virtual'
+		const input = './test-stubs/virtual'
 
 		it('With include (absolute path)', async function() {
 			let results = await getResults(input, "index.pug", `p
@@ -133,7 +133,7 @@ block content
 	})
 
 	context('Filters', function() {
-		const input = './pug/test-stubs/virtual'
+		const input = './test-stubs/virtual'
 
 		it('Add one filter', async function() {
 			let pugOptions = {
@@ -157,7 +157,7 @@ block content
 	})
 
 	context('Universal filters', function() {
-		const input = './pug/test-stubs/virtual'
+		const input = './test-stubs/virtual'
 
 		it('Add all universal filters', async function() {
 			let eleventyInstance = new Eleventy(input, undefined, {
